@@ -1,4 +1,4 @@
-SantosGUI, as always, is a work in progress. Future work that is currently not planned to be implemented by the core team will be listed on this page. This is a great place to pick an area for you to contribute to.
+SantosGUI is a work in progress. Future work that is currently not planned to be implemented by the core team will be listed on this page. This is a great place to pick an area for you to contribute to.
 
 # Future Work
 
