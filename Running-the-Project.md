@@ -7,9 +7,11 @@ You can run the `app.py` file from any directory.
 From a terminal, run the following commands to run the application:
 
 ```bash
+# First, activate conda environment
 source activate santosgui # Bash shell
 activate santosgui # Windows Command Prompt
 
+# Run the application
 python application/app.py
 
 # After application exits:
