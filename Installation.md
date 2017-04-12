@@ -1,4 +1,4 @@
-SantosGUI is a Python application that uses PyQt for GUI elements. It is recommended to run this project with `conda`.
+Installation of project dependencies is handled by `conda` for this project.
 
 There are three steps to installation: [conda installation](#conda-installation), [dependency installation](#dependency-installation), and [codec installation](#video-codec-installation).
 
