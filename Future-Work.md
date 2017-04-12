@@ -20,3 +20,7 @@ The homography step is too difficult for users. There are many ways that this ca
 ## Configuration Improvements
 
 To make configuration easier, you could show videos side-by-side and ask the user to select preferred video until done.
+
+## Mask File
+
+Our server can take a mask file that will determine a part of the video to ignore movement in. This will be useful in not tracking moving tree branches, or pedestrians on the sidewalk. We should build a portion of the GUI to allow users to choose parts of the video to ignore objects in.
