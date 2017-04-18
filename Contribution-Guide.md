@@ -1,1 +1,0 @@
-Our project is maintained using the [fork and pull request workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962). To contribute to our project, please fork our repository, do your work on a branch of your forked repository, and create a pull request when you are done.
