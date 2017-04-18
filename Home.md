@@ -12,14 +12,14 @@ If you're just getting started and would like an overview of how the application
 
 Our project is maintained using the [fork and pull request workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962). To contribute to our project, please fork our repository, do your work on a branch of your forked repository, and create a pull request when you are done.
 
-## Using SantosGUI without Developing
-
-To use SantosGUI without having to perform the longer installation instructions, you can download an executable that is linked to on our [[downloads page|Downloads]].
-
-## Using SantosGUI
+## Running SantosGUI
 
 To run SantosGUI, simply run `python application/app.py`.
 
 ### SantosCloud Instance
 
 SantosGUI requires an instance of our server application to perform the analysis on a video. For a list of currently running servers to use, look at [the list of currently running SantosCloud servers](https://github.com/santosfamilyfoundation/SantosCloud/wiki/Running-Servers). When creating a project in SantosGUI, you must specify this server.
+
+## Using SantosGUI without Developing
+
+To use SantosGUI without having to perform the longer installation instructions, you can download an executable that is linked to on our [[downloads page|Downloads]].
