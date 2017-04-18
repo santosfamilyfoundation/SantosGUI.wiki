@@ -22,4 +22,4 @@ SantosGUI requires an instance of our server application to perform the analysis
 
 ## Using SantosGUI without Developing
 
-To use SantosGUI without having to perform the longer installation instructions, you can download an executable that is linked to on our [[downloads page|Downloads]].
+To use SantosGUI without having to perform the longer installation instructions, you can download an executable that is linked to on our [[downloads page|Package Downloads]].
