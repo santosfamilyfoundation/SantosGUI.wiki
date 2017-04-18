@@ -1,10 +1,10 @@
 [[Home]]
 
-System Overview
+[[System Architecture]]
 
-- [[System Architecture]]
-- [[Application Architecture]]
-- [[Project Structure]]
+[[Application Architecture]]
+
+[[Project Structure]]
 
 [[Installation]]
 
