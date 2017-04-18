@@ -12,9 +12,9 @@ If you're just getting started and would like an overview of how the application
 
 Our project is maintained using the [fork and pull request workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962). To contribute to our project, please fork our repository, do your work on a branch of your forked repository, and create a pull request when you are done.
 
-## Running SantosGUI
+## Running the project.
 
-To run SantosGUI, simply run `python application/app.py`.
+See [[Running the Project]] for information on running the project. To run the project, you must have the IP address for an instance of the SantosCloud server.
 
 ### SantosCloud Instance
 
