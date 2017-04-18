@@ -2,6 +2,8 @@ Welcome to the Wiki for SantosGUI!
 
 SantosGUI is a part of the SantosPlatform, a software system that analyzes intersection video to produce traffic safety metrics. SantosGUI interfaces with [SantosCloud](https://github.com/santosfamilyfoundation/SantosCloud) to perform the analysis.
 
+See our [[System Architecture]] page for more information about the working of the entire system, or the [[Application Architecture]] page for more information about SantosGUI's structure.
+
 ## Developing for SantosGUI
 
 To develop for SantosGUI, install SantosGUI using our [[installation instructions|Installation]]. Then review our [contribution guide below](#contribution-guide), and begin working on an issue or [[future work|Future Work]].
