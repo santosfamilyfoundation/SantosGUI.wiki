@@ -5,3 +5,4 @@
 - User Guide
 - Parameter Guide
 - Team
+- Workflow
